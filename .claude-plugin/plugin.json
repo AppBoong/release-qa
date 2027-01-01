@@ -1,0 +1,9 @@
+{
+  "name": "release-qa",
+  "version": "1.0.0",
+  "description": "Reads an iOS app's code and docs, writes QA scenarios, keeps the ones you type yourself, and runs them by operating a connected iPhone. Falls back to the simulator through Xcode's own MCP server.",
+  "author": { "name": "AppBoong" },
+  "license": "MIT",
+  "repository": "https://github.com/AppBoong/release-qa",
+  "keywords": ["ios", "qa", "testing", "iphone", "real-device", "xcode", "korean"]
+}

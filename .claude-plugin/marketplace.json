@@ -1,0 +1,12 @@
+{
+  "name": "release-qa",
+  "description": "QA for iOS apps on a real iPhone.",
+  "owner": { "name": "AppBoong" },
+  "plugins": [
+    {
+      "name": "release-qa",
+      "source": "./",
+      "description": "Writes QA scenarios from code and docs, adds your own, and runs them on a connected iPhone."
+    }
+  ]
+}
